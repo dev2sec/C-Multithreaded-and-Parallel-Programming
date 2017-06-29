@@ -1,0 +1,21 @@
+﻿<Window x:Class="SMSEncryption.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="SMS Encryption Engine" Height="656.611" Width="869.216">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="157*"/>
+        </Grid.ColumnDefinitions>
+        <TextBlock HorizontalAlignment="Left" Margin="10,10,0,0" TextWrapping="Wrap" Text="SMS Encryption Engine" VerticalAlignment="Top" FontWeight="Bold" FontSize="48" FontFamily="Vijaya" Width="455"/>
+        <TextBlock HorizontalAlignment="Left" Margin="10,134,0,0" TextWrapping="Wrap" Text="Original Messages" VerticalAlignment="Top" FontWeight="Bold" FontSize="24" FontFamily="Times New Roman" Width="328"/>
+        <TextBlock HorizontalAlignment="Left" Margin="10,396,0,0" TextWrapping="Wrap" Text="Encrypted Messages(by thread 1)" VerticalAlignment="Top" FontWeight="Bold" FontSize="24" FontFamily="Times New Roman" Width="372"/>
+        <TextBox x:Name="txtOriginalSMS" HorizontalAlignment="Left" Height="165" Margin="10,167,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="605" FontSize="18" FontFamily="Times New Roman" AcceptsReturn="True"/>
+        <TextBox x:Name="txtEncryptedSMS" HorizontalAlignment="Left" Height="168" Margin="10,429,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="605" FontSize="18" FontFamily="Times New Roman"/>
+        <Button x:Name="butTest" Content="Test" HorizontalAlignment="Left" Height="64" Margin="676,212,0,0" VerticalAlignment="Top" Width="151" FontSize="24" FontWeight="Bold" FontFamily="Times New Roman" Click="butTest_Click"/>
+        <Button x:Name="butRunInThread" Content="Run in a Thread" HorizontalAlignment="Left" Height="62" Margin="655,307,0,0" VerticalAlignment="Top" Width="196" FontSize="24" FontWeight="Bold" FontFamily="Times New Roman" Click="butRunInThread_Click"/>
+        <Label Content="Number of Messages &#xA;Encrypted( by &#xD;&#xA;thread 1)" HorizontalAlignment="Left" Margin="655,424,0,0" VerticalAlignment="Top" FontFamily="Times New Roman" FontSize="22" FontWeight="Bold" Height="93"/>
+        <Label x:Name="lblNumberOfSMSEncrypted" Content="0" HorizontalAlignment="Left" Margin="698,522,0,0" VerticalAlignment="Top" FontFamily="Times New Roman" FontSize="36" FontWeight="Bold" Height="75" Width="129" RenderTransformOrigin="1.212,0.446"/>
+        <Image x:Name="imgTextMessage" HorizontalAlignment="Left" Height="151" Margin="652,11,0,0" VerticalAlignment="Top" Width="175" RenderTransformOrigin="0.254,0.528" Source="Resources\textmessages.jpg"/>
+
+    </Grid>
+</Window>

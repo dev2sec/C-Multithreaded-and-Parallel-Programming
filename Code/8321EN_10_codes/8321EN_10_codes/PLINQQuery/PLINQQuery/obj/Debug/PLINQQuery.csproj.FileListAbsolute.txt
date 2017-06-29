@@ -1,0 +1,12 @@
+C:\Users\rer1\Google Drive\C# Multithreaded book\7-11 Chapters\chapter10\8321EN_10_codes\PLINQQuery\PLINQQuery\bin\Debug\PLINQQuery.exe.config
+C:\Users\rer1\Google Drive\C# Multithreaded book\7-11 Chapters\chapter10\8321EN_10_codes\PLINQQuery\PLINQQuery\bin\Debug\PLINQQuery.exe
+C:\Users\rer1\Google Drive\C# Multithreaded book\7-11 Chapters\chapter10\8321EN_10_codes\PLINQQuery\PLINQQuery\bin\Debug\PLINQQuery.pdb
+C:\Users\rer1\Google Drive\C# Multithreaded book\7-11 Chapters\chapter10\8321EN_10_codes\PLINQQuery\PLINQQuery\obj\Debug\PLINQQuery.csprojResolveAssemblyReference.cache
+C:\Users\rer1\Google Drive\C# Multithreaded book\7-11 Chapters\chapter10\8321EN_10_codes\PLINQQuery\PLINQQuery\obj\Debug\PLINQQuery.exe
+C:\Users\rer1\Google Drive\C# Multithreaded book\7-11 Chapters\chapter10\8321EN_10_codes\PLINQQuery\PLINQQuery\obj\Debug\PLINQQuery.pdb
+E:\8321EN\Code\8321EN_10_codes\8321EN_10_codes\PLINQQuery\PLINQQuery\bin\Debug\PLINQQuery.exe.config
+E:\8321EN\Code\8321EN_10_codes\8321EN_10_codes\PLINQQuery\PLINQQuery\obj\Debug\PLINQQuery.exe
+E:\8321EN\Code\8321EN_10_codes\8321EN_10_codes\PLINQQuery\PLINQQuery\obj\Debug\PLINQQuery.pdb
+E:\8321EN\Code\8321EN_10_codes\8321EN_10_codes\PLINQQuery\PLINQQuery\bin\Debug\PLINQQuery.exe
+E:\8321EN\Code\8321EN_10_codes\8321EN_10_codes\PLINQQuery\PLINQQuery\bin\Debug\PLINQQuery.pdb
+E:\8321EN\Code\8321EN_10_codes\8321EN_10_codes\PLINQQuery\PLINQQuery\obj\Debug\PLINQQuery.csprojResolveAssemblyReference.cache

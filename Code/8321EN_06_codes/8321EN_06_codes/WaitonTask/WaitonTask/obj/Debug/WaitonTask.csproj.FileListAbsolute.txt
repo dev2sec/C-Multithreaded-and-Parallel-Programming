@@ -1,0 +1,12 @@
+C:\Users\rer1\Google Drive\C# Multithreaded book\1-6 chapters\Chapter6\8321EN_06_codes\WaitonTask\WaitonTask\bin\Debug\WaitonTask.exe.config
+C:\Users\rer1\Google Drive\C# Multithreaded book\1-6 chapters\Chapter6\8321EN_06_codes\WaitonTask\WaitonTask\bin\Debug\WaitonTask.exe
+C:\Users\rer1\Google Drive\C# Multithreaded book\1-6 chapters\Chapter6\8321EN_06_codes\WaitonTask\WaitonTask\bin\Debug\WaitonTask.pdb
+C:\Users\rer1\Google Drive\C# Multithreaded book\1-6 chapters\Chapter6\8321EN_06_codes\WaitonTask\WaitonTask\obj\Debug\WaitonTask.csprojResolveAssemblyReference.cache
+C:\Users\rer1\Google Drive\C# Multithreaded book\1-6 chapters\Chapter6\8321EN_06_codes\WaitonTask\WaitonTask\obj\Debug\WaitonTask.exe
+C:\Users\rer1\Google Drive\C# Multithreaded book\1-6 chapters\Chapter6\8321EN_06_codes\WaitonTask\WaitonTask\obj\Debug\WaitonTask.pdb
+E:\8321EN\Code\8321EN_06_codes\8321EN_06_codes\WaitonTask\WaitonTask\bin\Debug\WaitonTask.exe.config
+E:\8321EN\Code\8321EN_06_codes\8321EN_06_codes\WaitonTask\WaitonTask\obj\Debug\WaitonTask.exe
+E:\8321EN\Code\8321EN_06_codes\8321EN_06_codes\WaitonTask\WaitonTask\obj\Debug\WaitonTask.pdb
+E:\8321EN\Code\8321EN_06_codes\8321EN_06_codes\WaitonTask\WaitonTask\bin\Debug\WaitonTask.exe
+E:\8321EN\Code\8321EN_06_codes\8321EN_06_codes\WaitonTask\WaitonTask\bin\Debug\WaitonTask.pdb
+E:\8321EN\Code\8321EN_06_codes\8321EN_06_codes\WaitonTask\WaitonTask\obj\Debug\WaitonTask.csprojResolveAssemblyReference.cache

@@ -1,0 +1,24 @@
+C:\Users\rer1\Google Drive\C# Multithreaded book\1-6 chapters\Chapter6\8321EN_06_codes\RandomCircles\RandomCircles\bin\Debug\RandomCircles.exe.config
+C:\Users\rer1\Google Drive\C# Multithreaded book\1-6 chapters\Chapter6\8321EN_06_codes\RandomCircles\RandomCircles\bin\Debug\RandomCircles.exe
+C:\Users\rer1\Google Drive\C# Multithreaded book\1-6 chapters\Chapter6\8321EN_06_codes\RandomCircles\RandomCircles\bin\Debug\RandomCircles.pdb
+C:\Users\rer1\Google Drive\C# Multithreaded book\1-6 chapters\Chapter6\8321EN_06_codes\RandomCircles\RandomCircles\obj\Debug\RandomCircles.csprojResolveAssemblyReference.cache
+C:\Users\rer1\Google Drive\C# Multithreaded book\1-6 chapters\Chapter6\8321EN_06_codes\RandomCircles\RandomCircles\obj\Debug\MainWindow.baml
+C:\Users\rer1\Google Drive\C# Multithreaded book\1-6 chapters\Chapter6\8321EN_06_codes\RandomCircles\RandomCircles\obj\Debug\MainWindow.g.cs
+C:\Users\rer1\Google Drive\C# Multithreaded book\1-6 chapters\Chapter6\8321EN_06_codes\RandomCircles\RandomCircles\obj\Debug\App.g.cs
+C:\Users\rer1\Google Drive\C# Multithreaded book\1-6 chapters\Chapter6\8321EN_06_codes\RandomCircles\RandomCircles\obj\Debug\RandomCircles_MarkupCompile.cache
+C:\Users\rer1\Google Drive\C# Multithreaded book\1-6 chapters\Chapter6\8321EN_06_codes\RandomCircles\RandomCircles\obj\Debug\RandomCircles.g.resources
+C:\Users\rer1\Google Drive\C# Multithreaded book\1-6 chapters\Chapter6\8321EN_06_codes\RandomCircles\RandomCircles\obj\Debug\RandomCircles.Properties.Resources.resources
+C:\Users\rer1\Google Drive\C# Multithreaded book\1-6 chapters\Chapter6\8321EN_06_codes\RandomCircles\RandomCircles\obj\Debug\RandomCircles.csproj.GenerateResource.Cache
+C:\Users\rer1\Google Drive\C# Multithreaded book\1-6 chapters\Chapter6\8321EN_06_codes\RandomCircles\RandomCircles\obj\Debug\RandomCircles.exe
+C:\Users\rer1\Google Drive\C# Multithreaded book\1-6 chapters\Chapter6\8321EN_06_codes\RandomCircles\RandomCircles\obj\Debug\RandomCircles.pdb
+E:\8321EN\Code\8321EN_06_codes\8321EN_06_codes\RandomCircles\RandomCircles\bin\Debug\RandomCircles.exe.config
+E:\8321EN\Code\8321EN_06_codes\8321EN_06_codes\RandomCircles\RandomCircles\obj\Debug\RandomCircles.exe
+E:\8321EN\Code\8321EN_06_codes\8321EN_06_codes\RandomCircles\RandomCircles\obj\Debug\RandomCircles.pdb
+E:\8321EN\Code\8321EN_06_codes\8321EN_06_codes\RandomCircles\RandomCircles\obj\Debug\RandomCircles.csprojResolveAssemblyReference.cache
+E:\8321EN\Code\8321EN_06_codes\8321EN_06_codes\RandomCircles\RandomCircles\obj\Debug\MainWindow.baml
+E:\8321EN\Code\8321EN_06_codes\8321EN_06_codes\RandomCircles\RandomCircles\obj\Debug\MainWindow.g.cs
+E:\8321EN\Code\8321EN_06_codes\8321EN_06_codes\RandomCircles\RandomCircles\obj\Debug\App.g.cs
+E:\8321EN\Code\8321EN_06_codes\8321EN_06_codes\RandomCircles\RandomCircles\obj\Debug\RandomCircles_MarkupCompile.cache
+E:\8321EN\Code\8321EN_06_codes\8321EN_06_codes\RandomCircles\RandomCircles\obj\Debug\RandomCircles.g.resources
+E:\8321EN\Code\8321EN_06_codes\8321EN_06_codes\RandomCircles\RandomCircles\obj\Debug\RandomCircles.Properties.Resources.resources
+E:\8321EN\Code\8321EN_06_codes\8321EN_06_codes\RandomCircles\RandomCircles\obj\Debug\RandomCircles.csproj.GenerateResource.Cache

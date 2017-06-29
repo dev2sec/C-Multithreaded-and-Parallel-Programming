@@ -1,0 +1,16 @@
+C:\Users\rer1\Google Drive\C# Multithreaded book\7-11 Chapters\chapter9\8321EN_09_codes\ProducerConsumerConsoleApp\ProducerConsumerConsoleApp\bin\Debug\ProducerConsumerConsoleApp.exe.config
+C:\Users\rer1\Google Drive\C# Multithreaded book\7-11 Chapters\chapter9\8321EN_09_codes\ProducerConsumerConsoleApp\ProducerConsumerConsoleApp\bin\Debug\ProducerConsumerConsoleApp.exe
+C:\Users\rer1\Google Drive\C# Multithreaded book\7-11 Chapters\chapter9\8321EN_09_codes\ProducerConsumerConsoleApp\ProducerConsumerConsoleApp\bin\Debug\ProducerConsumerConsoleApp.pdb
+C:\Users\rer1\Google Drive\C# Multithreaded book\7-11 Chapters\chapter9\8321EN_09_codes\ProducerConsumerConsoleApp\ProducerConsumerConsoleApp\bin\Debug\System.Threading.Tasks.Dataflow.dll
+C:\Users\rer1\Google Drive\C# Multithreaded book\7-11 Chapters\chapter9\8321EN_09_codes\ProducerConsumerConsoleApp\ProducerConsumerConsoleApp\bin\Debug\System.Threading.Tasks.Dataflow.xml
+C:\Users\rer1\Google Drive\C# Multithreaded book\7-11 Chapters\chapter9\8321EN_09_codes\ProducerConsumerConsoleApp\ProducerConsumerConsoleApp\obj\Debug\ProducerConsumerConsoleApp.csprojResolveAssemblyReference.cache
+C:\Users\rer1\Google Drive\C# Multithreaded book\7-11 Chapters\chapter9\8321EN_09_codes\ProducerConsumerConsoleApp\ProducerConsumerConsoleApp\obj\Debug\ProducerConsumerConsoleApp.exe
+C:\Users\rer1\Google Drive\C# Multithreaded book\7-11 Chapters\chapter9\8321EN_09_codes\ProducerConsumerConsoleApp\ProducerConsumerConsoleApp\obj\Debug\ProducerConsumerConsoleApp.pdb
+E:\8321EN\Code\8321EN_09_codes\8321EN_09_codes\ProducerConsumerConsoleApp\ProducerConsumerConsoleApp\bin\Debug\ProducerConsumerConsoleApp.exe.config
+E:\8321EN\Code\8321EN_09_codes\8321EN_09_codes\ProducerConsumerConsoleApp\ProducerConsumerConsoleApp\obj\Debug\ProducerConsumerConsoleApp.exe
+E:\8321EN\Code\8321EN_09_codes\8321EN_09_codes\ProducerConsumerConsoleApp\ProducerConsumerConsoleApp\obj\Debug\ProducerConsumerConsoleApp.pdb
+E:\8321EN\Code\8321EN_09_codes\8321EN_09_codes\ProducerConsumerConsoleApp\ProducerConsumerConsoleApp\bin\Debug\ProducerConsumerConsoleApp.exe
+E:\8321EN\Code\8321EN_09_codes\8321EN_09_codes\ProducerConsumerConsoleApp\ProducerConsumerConsoleApp\bin\Debug\ProducerConsumerConsoleApp.pdb
+E:\8321EN\Code\8321EN_09_codes\8321EN_09_codes\ProducerConsumerConsoleApp\ProducerConsumerConsoleApp\bin\Debug\System.Threading.Tasks.Dataflow.dll
+E:\8321EN\Code\8321EN_09_codes\8321EN_09_codes\ProducerConsumerConsoleApp\ProducerConsumerConsoleApp\bin\Debug\System.Threading.Tasks.Dataflow.xml
+E:\8321EN\Code\8321EN_09_codes\8321EN_09_codes\ProducerConsumerConsoleApp\ProducerConsumerConsoleApp\obj\Debug\ProducerConsumerConsoleApp.csprojResolveAssemblyReference.cache

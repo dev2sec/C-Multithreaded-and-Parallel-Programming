@@ -1,0 +1,26 @@
+C:\Users\rer1\Google Drive\C# Multithreaded book\7-11 Chapters\chapter10\8321EN_10_codes\PLINQQuery\WpfPLINQQuery\bin\Debug\WpfPLINQQuery.exe.config
+C:\Users\rer1\Google Drive\C# Multithreaded book\7-11 Chapters\chapter10\8321EN_10_codes\PLINQQuery\WpfPLINQQuery\bin\Debug\WpfPLINQQuery.exe
+C:\Users\rer1\Google Drive\C# Multithreaded book\7-11 Chapters\chapter10\8321EN_10_codes\PLINQQuery\WpfPLINQQuery\bin\Debug\WpfPLINQQuery.pdb
+C:\Users\rer1\Google Drive\C# Multithreaded book\7-11 Chapters\chapter10\8321EN_10_codes\PLINQQuery\WpfPLINQQuery\obj\Debug\WpfPLINQQuery.csprojResolveAssemblyReference.cache
+C:\Users\rer1\Google Drive\C# Multithreaded book\7-11 Chapters\chapter10\8321EN_10_codes\PLINQQuery\WpfPLINQQuery\obj\Debug\MainWindow.baml
+C:\Users\rer1\Google Drive\C# Multithreaded book\7-11 Chapters\chapter10\8321EN_10_codes\PLINQQuery\WpfPLINQQuery\obj\Debug\MainWindow.g.cs
+C:\Users\rer1\Google Drive\C# Multithreaded book\7-11 Chapters\chapter10\8321EN_10_codes\PLINQQuery\WpfPLINQQuery\obj\Debug\App.g.cs
+C:\Users\rer1\Google Drive\C# Multithreaded book\7-11 Chapters\chapter10\8321EN_10_codes\PLINQQuery\WpfPLINQQuery\obj\Debug\WpfPLINQQuery_MarkupCompile.cache
+C:\Users\rer1\Google Drive\C# Multithreaded book\7-11 Chapters\chapter10\8321EN_10_codes\PLINQQuery\WpfPLINQQuery\obj\Debug\WpfPLINQQuery.g.resources
+C:\Users\rer1\Google Drive\C# Multithreaded book\7-11 Chapters\chapter10\8321EN_10_codes\PLINQQuery\WpfPLINQQuery\obj\Debug\WpfPLINQQuery.Properties.Resources.resources
+C:\Users\rer1\Google Drive\C# Multithreaded book\7-11 Chapters\chapter10\8321EN_10_codes\PLINQQuery\WpfPLINQQuery\obj\Debug\WpfPLINQQuery.csproj.GenerateResource.Cache
+C:\Users\rer1\Google Drive\C# Multithreaded book\7-11 Chapters\chapter10\8321EN_10_codes\PLINQQuery\WpfPLINQQuery\obj\Debug\WpfPLINQQuery.exe
+C:\Users\rer1\Google Drive\C# Multithreaded book\7-11 Chapters\chapter10\8321EN_10_codes\PLINQQuery\WpfPLINQQuery\obj\Debug\WpfPLINQQuery.pdb
+E:\8321EN\Code\8321EN_10_codes\8321EN_10_codes\PLINQQuery\WpfPLINQQuery\bin\Debug\WpfPLINQQuery.exe.config
+E:\8321EN\Code\8321EN_10_codes\8321EN_10_codes\PLINQQuery\WpfPLINQQuery\obj\Debug\WpfPLINQQuery.exe
+E:\8321EN\Code\8321EN_10_codes\8321EN_10_codes\PLINQQuery\WpfPLINQQuery\obj\Debug\WpfPLINQQuery.pdb
+E:\8321EN\Code\8321EN_10_codes\8321EN_10_codes\PLINQQuery\WpfPLINQQuery\bin\Debug\WpfPLINQQuery.exe
+E:\8321EN\Code\8321EN_10_codes\8321EN_10_codes\PLINQQuery\WpfPLINQQuery\bin\Debug\WpfPLINQQuery.pdb
+E:\8321EN\Code\8321EN_10_codes\8321EN_10_codes\PLINQQuery\WpfPLINQQuery\obj\Debug\WpfPLINQQuery.csprojResolveAssemblyReference.cache
+E:\8321EN\Code\8321EN_10_codes\8321EN_10_codes\PLINQQuery\WpfPLINQQuery\obj\Debug\MainWindow.baml
+E:\8321EN\Code\8321EN_10_codes\8321EN_10_codes\PLINQQuery\WpfPLINQQuery\obj\Debug\MainWindow.g.cs
+E:\8321EN\Code\8321EN_10_codes\8321EN_10_codes\PLINQQuery\WpfPLINQQuery\obj\Debug\App.g.cs
+E:\8321EN\Code\8321EN_10_codes\8321EN_10_codes\PLINQQuery\WpfPLINQQuery\obj\Debug\WpfPLINQQuery_MarkupCompile.cache
+E:\8321EN\Code\8321EN_10_codes\8321EN_10_codes\PLINQQuery\WpfPLINQQuery\obj\Debug\WpfPLINQQuery.g.resources
+E:\8321EN\Code\8321EN_10_codes\8321EN_10_codes\PLINQQuery\WpfPLINQQuery\obj\Debug\WpfPLINQQuery.Properties.Resources.resources
+E:\8321EN\Code\8321EN_10_codes\8321EN_10_codes\PLINQQuery\WpfPLINQQuery\obj\Debug\WpfPLINQQuery.csproj.GenerateResource.Cache

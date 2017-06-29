@@ -1,0 +1,18 @@
+﻿<Window x:Class="RandomCircles.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Random Circles" Height="576.993" Width="906.703">
+    <Grid>
+        <Ellipse x:Name="Circle1" Fill="#FFF4F4F5" HorizontalAlignment="Left" Height="180" Margin="42,106,0,0" Stroke="Black" VerticalAlignment="Top" Width="180"/>
+        <Ellipse x:Name="Circle2" Fill="#FFF4F4F5" HorizontalAlignment="Left" Height="180" Margin="255,106,0,0" Stroke="Black" VerticalAlignment="Top" Width="180" RenderTransformOrigin="2.428,0.496"/>
+        <Ellipse x:Name="Circle3" Fill="#FFF4F4F5" HorizontalAlignment="Left" Height="180" Margin="461,106,0,0" Stroke="Black" VerticalAlignment="Top" Width="180"/>
+        <TextBox x:Name="text1" Background="#FFF4F4F5" HorizontalAlignment="Left" Height="124" Margin="72,138,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="121"/>
+        <TextBox x:Name="text2" Background="#FFF4F4F5" HorizontalAlignment="Left" Height="112" Margin="283,138,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="129"/>
+        <TextBox x:Name="text3" Background="#FFF4F4F5" HorizontalAlignment="Left" Height="112" Margin="493,138,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="123"/>
+        <Button x:Name="btnRandomAll" Content="Random All" HorizontalAlignment="Left" Height="50" Margin="32,306,0,0" VerticalAlignment="Top" Width="161" Click="btnRandomAll_Click"/>
+        <Button x:Name="btnRandomFirst" Content="Random First" HorizontalAlignment="Left" Height="50" Margin="32,400,0,0" VerticalAlignment="Top" Width="161" Click="btnRandomFirst_Click"/>
+        <Ellipse x:Name="Circle4" Fill="#FFF4F4F5" HorizontalAlignment="Left" Height="180" Margin="266,306,0,0" Stroke="Black" VerticalAlignment="Top" Width="180"/>
+        <TextBox x:Name="text4" Background="#FFF4F4F5" HorizontalAlignment="Left" Height="112" Margin="289,338,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="123"/>
+
+    </Grid>
+</Window>

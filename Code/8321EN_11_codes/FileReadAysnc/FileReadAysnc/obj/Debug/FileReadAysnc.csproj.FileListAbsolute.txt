@@ -1,0 +1,12 @@
+C:\Users\rer1\Google Drive\C# Multithreaded book\7-11 Chapters\chapter11\8321EN_11_codes\FileReadAysnc\FileReadAysnc\bin\Debug\FileReadAysnc.exe.config
+C:\Users\rer1\Google Drive\C# Multithreaded book\7-11 Chapters\chapter11\8321EN_11_codes\FileReadAysnc\FileReadAysnc\bin\Debug\FileReadAysnc.exe
+C:\Users\rer1\Google Drive\C# Multithreaded book\7-11 Chapters\chapter11\8321EN_11_codes\FileReadAysnc\FileReadAysnc\bin\Debug\FileReadAysnc.pdb
+C:\Users\rer1\Google Drive\C# Multithreaded book\7-11 Chapters\chapter11\8321EN_11_codes\FileReadAysnc\FileReadAysnc\obj\Debug\FileReadAysnc.csprojResolveAssemblyReference.cache
+C:\Users\rer1\Google Drive\C# Multithreaded book\7-11 Chapters\chapter11\8321EN_11_codes\FileReadAysnc\FileReadAysnc\obj\Debug\FileReadAysnc.exe
+C:\Users\rer1\Google Drive\C# Multithreaded book\7-11 Chapters\chapter11\8321EN_11_codes\FileReadAysnc\FileReadAysnc\obj\Debug\FileReadAysnc.pdb
+E:\8321EN\Code\8321EN_11_codes\FileReadAysnc\FileReadAysnc\bin\Debug\FileReadAysnc.exe.config
+E:\8321EN\Code\8321EN_11_codes\FileReadAysnc\FileReadAysnc\obj\Debug\FileReadAysnc.exe
+E:\8321EN\Code\8321EN_11_codes\FileReadAysnc\FileReadAysnc\obj\Debug\FileReadAysnc.pdb
+E:\8321EN\Code\8321EN_11_codes\FileReadAysnc\FileReadAysnc\bin\Debug\FileReadAysnc.exe
+E:\8321EN\Code\8321EN_11_codes\FileReadAysnc\FileReadAysnc\bin\Debug\FileReadAysnc.pdb
+E:\8321EN\Code\8321EN_11_codes\FileReadAysnc\FileReadAysnc\obj\Debug\FileReadAysnc.csprojResolveAssemblyReference.cache

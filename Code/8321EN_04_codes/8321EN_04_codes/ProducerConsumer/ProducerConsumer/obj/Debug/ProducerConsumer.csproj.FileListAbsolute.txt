@@ -1,0 +1,15 @@
+C:\Users\rer1\Google Drive\C# Multithreaded book\1-6 chapters\Chapter4\ProducerConsumer\ProducerConsumer\bin\Debug\ProducerConsumer.exe.config
+C:\Users\rer1\Google Drive\C# Multithreaded book\1-6 chapters\Chapter4\ProducerConsumer\ProducerConsumer\bin\Debug\ProducerConsumer.exe
+C:\Users\rer1\Google Drive\C# Multithreaded book\1-6 chapters\Chapter4\ProducerConsumer\ProducerConsumer\bin\Debug\ProducerConsumer.pdb
+C:\Users\rer1\Google Drive\C# Multithreaded book\1-6 chapters\Chapter4\ProducerConsumer\ProducerConsumer\obj\Debug\ProducerConsumer.csprojResolveAssemblyReference.cache
+C:\Users\rer1\Google Drive\C# Multithreaded book\1-6 chapters\Chapter4\ProducerConsumer\ProducerConsumer\obj\Debug\ProducerConsumer.exe
+C:\Users\rer1\Google Drive\C# Multithreaded book\1-6 chapters\Chapter4\ProducerConsumer\ProducerConsumer\obj\Debug\ProducerConsumer.pdb
+C:\Users\rer1\Google Drive\C# Multithreaded book\1-6 chapters\Chapter4\8321EN_04_codes\ProducerConsumer\ProducerConsumer\bin\Debug\ProducerConsumer.exe.config
+C:\Users\rer1\Google Drive\C# Multithreaded book\1-6 chapters\Chapter4\8321EN_04_codes\ProducerConsumer\ProducerConsumer\obj\Debug\ProducerConsumer.exe
+C:\Users\rer1\Google Drive\C# Multithreaded book\1-6 chapters\Chapter4\8321EN_04_codes\ProducerConsumer\ProducerConsumer\obj\Debug\ProducerConsumer.pdb
+E:\8321EN\Code\8321EN_04_codes\8321EN_04_codes\ProducerConsumer\ProducerConsumer\bin\Debug\ProducerConsumer.exe.config
+E:\8321EN\Code\8321EN_04_codes\8321EN_04_codes\ProducerConsumer\ProducerConsumer\obj\Debug\ProducerConsumer.pdb
+E:\8321EN\Code\8321EN_04_codes\8321EN_04_codes\ProducerConsumer\ProducerConsumer\bin\Debug\ProducerConsumer.exe
+E:\8321EN\Code\8321EN_04_codes\8321EN_04_codes\ProducerConsumer\ProducerConsumer\bin\Debug\ProducerConsumer.pdb
+E:\8321EN\Code\8321EN_04_codes\8321EN_04_codes\ProducerConsumer\ProducerConsumer\obj\Debug\ProducerConsumer.csprojResolveAssemblyReference.cache
+E:\8321EN\Code\8321EN_04_codes\8321EN_04_codes\ProducerConsumer\ProducerConsumer\obj\Debug\ProducerConsumer.exe

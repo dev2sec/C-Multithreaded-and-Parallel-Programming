@@ -1,0 +1,12 @@
+C:\Users\rer1\Google Drive\C# Multithreaded book\7-11 Chapters\chapter11\8321EN_11_codes\FileReadAsyncWithDelegate\FileReadAsyncWithDelegate\bin\Debug\FileReadAsyncWithDelegate.exe.config
+C:\Users\rer1\Google Drive\C# Multithreaded book\7-11 Chapters\chapter11\8321EN_11_codes\FileReadAsyncWithDelegate\FileReadAsyncWithDelegate\bin\Debug\FileReadAsyncWithDelegate.exe
+C:\Users\rer1\Google Drive\C# Multithreaded book\7-11 Chapters\chapter11\8321EN_11_codes\FileReadAsyncWithDelegate\FileReadAsyncWithDelegate\bin\Debug\FileReadAsyncWithDelegate.pdb
+C:\Users\rer1\Google Drive\C# Multithreaded book\7-11 Chapters\chapter11\8321EN_11_codes\FileReadAsyncWithDelegate\FileReadAsyncWithDelegate\obj\Debug\FileReadAsyncWithDelegate.csprojResolveAssemblyReference.cache
+C:\Users\rer1\Google Drive\C# Multithreaded book\7-11 Chapters\chapter11\8321EN_11_codes\FileReadAsyncWithDelegate\FileReadAsyncWithDelegate\obj\Debug\FileReadAsyncWithDelegate.exe
+C:\Users\rer1\Google Drive\C# Multithreaded book\7-11 Chapters\chapter11\8321EN_11_codes\FileReadAsyncWithDelegate\FileReadAsyncWithDelegate\obj\Debug\FileReadAsyncWithDelegate.pdb
+E:\8321EN\Code\8321EN_11_codes\FileReadAsyncWithDelegate\FileReadAsyncWithDelegate\bin\Debug\FileReadAsyncWithDelegate.exe.config
+E:\8321EN\Code\8321EN_11_codes\FileReadAsyncWithDelegate\FileReadAsyncWithDelegate\obj\Debug\FileReadAsyncWithDelegate.exe
+E:\8321EN\Code\8321EN_11_codes\FileReadAsyncWithDelegate\FileReadAsyncWithDelegate\obj\Debug\FileReadAsyncWithDelegate.pdb
+E:\8321EN\Code\8321EN_11_codes\FileReadAsyncWithDelegate\FileReadAsyncWithDelegate\bin\Debug\FileReadAsyncWithDelegate.exe
+E:\8321EN\Code\8321EN_11_codes\FileReadAsyncWithDelegate\FileReadAsyncWithDelegate\bin\Debug\FileReadAsyncWithDelegate.pdb
+E:\8321EN\Code\8321EN_11_codes\FileReadAsyncWithDelegate\FileReadAsyncWithDelegate\obj\Debug\FileReadAsyncWithDelegate.csprojResolveAssemblyReference.cache

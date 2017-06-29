@@ -1,0 +1,13 @@
+E:\8321EN\Code\8321EN_07_codes\8321EN_07_codes\ParallelMath\ParallelMath\ParallelMath\bin\Debug\ParallelMath.exe.config
+E:\8321EN\Code\8321EN_07_codes\8321EN_07_codes\ParallelMath\ParallelMath\ParallelMath\bin\Debug\ParallelMath.exe
+E:\8321EN\Code\8321EN_07_codes\8321EN_07_codes\ParallelMath\ParallelMath\ParallelMath\bin\Debug\ParallelMath.pdb
+E:\8321EN\Code\8321EN_07_codes\8321EN_07_codes\ParallelMath\ParallelMath\ParallelMath\obj\Debug\ParallelMath1.csprojResolveAssemblyReference.cache
+E:\8321EN\Code\8321EN_07_codes\8321EN_07_codes\ParallelMath\ParallelMath\ParallelMath\obj\Debug\MainWindow.baml
+E:\8321EN\Code\8321EN_07_codes\8321EN_07_codes\ParallelMath\ParallelMath\ParallelMath\obj\Debug\MainWindow.g.cs
+E:\8321EN\Code\8321EN_07_codes\8321EN_07_codes\ParallelMath\ParallelMath\ParallelMath\obj\Debug\App.g.cs
+E:\8321EN\Code\8321EN_07_codes\8321EN_07_codes\ParallelMath\ParallelMath\ParallelMath\obj\Debug\ParallelMath_MarkupCompile.cache
+E:\8321EN\Code\8321EN_07_codes\8321EN_07_codes\ParallelMath\ParallelMath\ParallelMath\obj\Debug\ParallelMath.g.resources
+E:\8321EN\Code\8321EN_07_codes\8321EN_07_codes\ParallelMath\ParallelMath\ParallelMath\obj\Debug\ParallelMath.Properties.Resources.resources
+E:\8321EN\Code\8321EN_07_codes\8321EN_07_codes\ParallelMath\ParallelMath\ParallelMath\obj\Debug\ParallelMath1.csproj.GenerateResource.Cache
+E:\8321EN\Code\8321EN_07_codes\8321EN_07_codes\ParallelMath\ParallelMath\ParallelMath\obj\Debug\ParallelMath.exe
+E:\8321EN\Code\8321EN_07_codes\8321EN_07_codes\ParallelMath\ParallelMath\ParallelMath\obj\Debug\ParallelMath.pdb
